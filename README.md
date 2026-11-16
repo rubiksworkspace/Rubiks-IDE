@@ -2,7 +2,7 @@
 > Remove this line to confirm you've reviewed this PR before submitting.
 # Rubiks IDE
 
-Rubiks IDE is a code editor for [Rubiks Workspace](https://rubiksworkspace.com), integrated with [Prime Agent (Rubiks)](https://github.com/rubiksworkspace/rubiks-harness). It is a modified version of [Zed](https://github.com/zed-industries/zed), the high-performance, multiplayer code editor from Zed Industries.
+Rubiks IDE is a code editor for [Rubiks Workspace](https://rubiksworkspace.com), integrated with [Prime Agent (Rubiks)](https://github.com/rubiksworkspace/rubiks-releases). It is a modified version of [Zed](https://github.com/zed-industries/zed), the high-performance, multiplayer code editor from Zed Industries.
 
 Rubiks IDE is an independent project. It is not made, endorsed or supported by Zed Industries, so please report problems [here](https://github.com/rubiksworkspace/Rubiks-IDE/issues), not to the Zed project.
 

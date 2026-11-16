@@ -41,12 +41,13 @@ pub const RUBIKS_ACCOUNT_URL: &str = "https://rubiksworkspace.com";
 /// taken from the gateway, so the company setup cannot make the IDE run other
 /// commands.
 const RUBIKS_PRIME_AGENT_INSTALLER_URL: &str =
-    "https://github.com/rubiksworkspace/rubiks-harness/releases/latest/download/install.sh";
+    "https://github.com/rubiksworkspace/rubiks-releases/releases/latest/download/install.sh";
 
-/// The newest Prime Agent (Rubiks) release: every push to the harness's main
+/// The newest Prime Agent (Rubiks) release, in the public binaries-only
+/// rubiksworkspace/rubiks-releases repository: every push to the harness main
 /// branch publishes one, tagged `v<version>`.
 const RUBIKS_PRIME_AGENT_LATEST_RELEASE_URL: &str =
-    "https://api.github.com/repos/rubiksworkspace/rubiks-harness/releases/latest";
+    "https://api.github.com/repos/rubiksworkspace/rubiks-releases/releases/latest";
 
 /// Prime Agent's official installer, for the platforms the Rubiks build is
 /// not published for.
