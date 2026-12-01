@@ -34,9 +34,9 @@ pub fn clone_from_rubiks(
     window
         .spawn(cx, async move |cx| {
             let repositories = match repositories.await {
-                Ok(repositories) if repositories.is_empty() => {
-                    Err(anyhow::anyhow!("no GitHub repositories found for your account"))
-                }
+                Ok(repositories) if repositories.is_empty() => Err(anyhow::anyhow!(
+                    "no GitHub repositories found for your account"
+                )),
                 result => result,
             };
             let repositories = match repositories {
